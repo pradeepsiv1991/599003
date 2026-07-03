@@ -1,0 +1,19 @@
+
+models:
+  - type: main
+    model: models/gemini-2.5-flash # Changed to the full model name including 'models/' prefix
+    provider: google
+    engine: google
+    api_key_env_var: GOOGLE_API_KEY
+    parameters:
+      temperature: 0.0
+      base_url: https://generativelanguage.googleapis.com/v1beta
+
+rails:
+  input:
+    flows:
+      - self check input
+
+  output:
+    flows:
+      - self check output
